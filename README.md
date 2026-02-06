@@ -1,118 +1,103 @@
-Customer Shopping Behavior Analysis
-📌 Project Overview
+# Customer Shopping Behavior Analysis 📊
 
-This project analyzes customer shopping behavior to uncover patterns in purchasing, spending habits, and customer preferences. The goal is to generate data-driven insights that can support business decisions related to marketing, customer segmentation, and sales optimization.
+## Overview
+This project focuses on analyzing customer shopping behavior to uncover patterns, trends, and actionable insights that help businesses improve sales strategy, customer retention, and decision-making. The analysis combines **Python**, **SQL**, and **Power BI** to deliver end-to-end data insights—from raw data to interactive dashboards.
 
-The analysis combines Python, SQL, and Power BI to deliver end-to-end analytics—from raw data exploration to interactive dashboards and business recommendations.
+---
 
-🧩 Business Problem
+## Business Problem
+Retail businesses generate large volumes of customer transaction data, but raw data alone does not provide meaningful insights.  
+This project aims to:
+- Understand customer purchasing patterns
+- Identify high-value customers and popular product categories
+- Analyze spending behavior across demographics
+- Support data-driven business decisions
 
-Understanding customer behavior is critical for:
+---
 
-Identifying high-value customers
+## Dataset
+- **Source:** Customer Shopping Behavior dataset (CSV)
+- **Data Includes:**
+  - Customer demographics
+  - Purchase history
+  - Product categories
+  - Payment methods
+  - Spending amounts and frequency
 
-Analyzing purchase frequency and spending trends
+---
 
-Optimizing product and category strategies
+## Tools & Technologies
+- **Python:** Pandas, NumPy, Matplotlib
+- **SQL:** Data querying and aggregation
+- **Power BI:** Interactive dashboard and visual storytelling
+- **Jupyter Notebook:** Data analysis and exploration
 
-Supporting targeted marketing initiatives
+---
 
-This project answers key business questions such as:
+## Project Workflow
+1. **Data Collection & Cleaning**
+   - Removed missing and inconsistent values
+   - Standardized column formats
+   - Prepared data for analysis
 
-What factors influence customer spending?
+2. **Exploratory Data Analysis (EDA)**
+   - Analyzed customer demographics
+   - Studied purchase frequency and spending behavior
+   - Identified top-selling categories and trends
 
-Which customer segments contribute the most revenue?
+3. **SQL Analysis**
+   - Wrote optimized SQL queries for customer segmentation
+   - Performed aggregations on sales, frequency, and revenue
+   - Extracted business KPIs
 
-How do shopping patterns vary across demographics and categories?
+4. **Dashboard Development**
+   - Built an interactive Power BI dashboard
+   - Visualized key metrics such as:
+     - Customer segments
+     - Sales by category
+     - Purchase frequency
+     - Revenue trends
 
-📂 Dataset
+---
 
-File: customer_shopping_behavior.csv
+## Key Insights
+- Identified high-spending customer segments contributing the most revenue
+- Discovered popular product categories driving repeat purchases
+- Observed purchasing trends based on customer demographics
+- Highlighted opportunities for targeted marketing strategies
 
-Description: Contains customer-level shopping data including demographics, purchase behavior, product categories, and spending information.
+---
 
-🛠 Tools & Technologies
-
-Python (Pandas, NumPy, Matplotlib, Seaborn)
-
-SQL (data querying and aggregation)
-
-Power BI (interactive dashboard & visual storytelling)
-
-Jupyter Notebook
-
-MS PowerPoint / PDF (business presentation & documentation)
-
-📁 Project Structure
-├── customer_shopping_behavior.csv        # Raw dataset
-├── Customer_Shopping_Behavior.ipynb      # Python analysis & EDA
-├── customer_behavior_sql_queries.sql     # SQL queries for insights
-├── customer behavior dashboard.pbix      # Power BI dashboard
-├── Customer-Shopping-Behavior-Analysis.pptx  # Business presentation
-├── Customer Shopping Behavior Analysis.pdf    # Report (PDF)
-├── Business Problem Document.pdf          # Problem statement & objectives
-└── README.md
-
-🔍 Analysis Performed
-Python (EDA & Analysis)
-
-Data cleaning and preprocessing
-
-Exploratory Data Analysis (EDA)
-
-Customer segmentation insights
-
-Spending and purchase behavior trends
-
-SQL
-
-Aggregation and filtering of customer data
-
-Revenue and purchase pattern analysis
-
-Query-based insights for business use cases
-
-Power BI
-
-Interactive dashboard showcasing:
-
-Customer demographics
-
-Spending distribution
-
-Product/category performance
-
-Key KPIs and trends
-
-📊 Key Insights
-
-Identification of high-value customer segments
-
-Spending patterns based on demographics and purchase frequency
-
-Popular product categories contributing to revenue
-
-Actionable insights for customer retention and marketing strategies
-
-(Detailed insights are available in the Power BI dashboard and presentation.)
-
-🚀 How to Use
-
-Clone the repository
-
-git clone https://github.com/your-username/customer-shopping-behavior-analysis.git
+## Repository Structure
+📁 Customer-Shopping-Behavior-Analysis
+│── 📄 customer_shopping_behavior.csv
+│── 📄 Customer_Shopping_Behavior.ipynb
+│── 📄 customer_behavior_sql_queries.sql
+│── 📄 customer behavior dashboard.pbix
+│── 📄 Customer-Shopping-Behavior-Analysis.pptx
+│── 📄 README.md
 
 
-Open the Jupyter Notebook to explore the Python analysis
 
-Run SQL queries using the provided .sql file
+---
 
-Open the Power BI .pbix file to interact with the dashboard
+## Business Impact
+- Enables data-driven customer segmentation
+- Supports strategic marketing and retention initiatives
+- Improves understanding of purchasing behavior and revenue drivers
+- Provides stakeholders with interactive, decision-ready insights
 
-📈 Outcome
+---
 
-This project demonstrates an end-to-end data analytics workflow, transforming raw customer data into meaningful insights and visual dashboards that support business decision-making.
+## Future Enhancements
+- Predictive modeling for customer churn
+- Customer lifetime value (CLV) estimation
+- Recommendation system integration
+- Automated data refresh for dashboards
 
-📬 Contact
+---
 
-For questions, feedback, or collaboration, feel free to connect via GitHub.
+## Author
+**Siddhi**  
+Aspiring Data Scientist | Data Analytics & Visualization  
+🔗 GitHub: https://github.com/Siddhisg
